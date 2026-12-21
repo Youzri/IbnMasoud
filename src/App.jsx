@@ -19,7 +19,7 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/index-2" element={<HomePage />} />
         <Route path="/index-3" element={<HomePage />} />
-        <Route path="/about" element={<GenericPage title="About Mihrab Islamic Center" />} />
+        <Route path="/about" element={<GenericPage title="About Ibn Masud Quran Academy" />} />
         <Route path="/courses" element={<CoursesPage style={1} />} />
         <Route path="/courses-2" element={<CoursesPage style={2} />} />
         <Route path="/course-details" element={<GenericPage title="Course Details" />} />
@@ -34,7 +34,7 @@ export default function App() {
         <Route path="/cart" element={<GenericPage title="Shopping Cart" />} />
         <Route path="/checkout" element={<GenericPage title="Checkout" />} />
         <Route path="/login" element={<GenericPage title="Student Login" />} />
-        <Route path="/register" element={<GenericPage title="Join Mihrab Academy" />} />
+        <Route path="/register" element={<GenericPage title="Join Ibn Masud Quran Academy" />} />
         <Route path="/faq" element={<GenericPage title="Frequently Asked Questions" />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/events" element={<GenericPage title="Upcoming Islamic Events" />} />

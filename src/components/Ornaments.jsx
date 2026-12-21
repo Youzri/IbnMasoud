@@ -1,78 +1,67 @@
 import React from 'react';
 
-export function MihrabLogo({ light = false }) {
+export function IbnMasudLogo({ light = false }) {
   return (
-    <span className="brand-logo">
-      <svg width="42" height="42" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path
-          d="M14 19C14 13.477 18.477 9 24 9C29.523 9 34 13.477 34 19V25H14V19Z"
-          fill="#F5C50B"
-        />
-        <path
-          d="M24 4L25.5 7.5H22.5L24 4Z"
-          fill="#F5C50B"
-        />
-        <path
-          d="M6 23L24 29L42 23V39L24 44L6 39V23Z"
-          fill={light ? '#ffffff' : '#1D8E5A'}
-          stroke={light ? '#1D8E5A' : '#111111'}
-          strokeWidth="1.6"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M24 29V44"
-          stroke={light ? '#1D8E5A' : '#ffffff'}
-          strokeWidth="1.6"
-        />
-        <path
-          d="M10 27L21 31M10 32L21 36M38 27L27 31M38 32L27 36"
-          stroke={light ? '#1D8E5A' : '#ffffff'}
-          strokeWidth="1.4"
-          strokeLinecap="round"
-        />
-      </svg>
+    <span className="brand-logo" style={{ gap: 10 }}>
+      <img
+        src="/assets/img/ibnMasudlogos/svg/Asset 5.svg"
+        alt="Ibn Mas'ud Quran Academy Logo"
+        style={{
+          height: light ? 50 : 48,
+          width: 'auto',
+          display: 'block',
+          filter: light ? 'brightness(1.12) contrast(1.05)' : 'none',
+        }}
+      />
       <span className="brand-text-wrap">
-        <span className="brand-name" style={{ color: light ? '#ffffff' : '#1D8E5A' }}>
-          Mihrab
+        <span
+          className="brand-name"
+          style={{
+            fontFamily: "'Playfair Display', Georgia, serif",
+            color: light ? '#ffffff' : '#820004',
+            fontSize: 20,
+            fontWeight: 700,
+            letterSpacing: '0.01em',
+          }}
+        >
+          Ibn Mas&apos;ud
         </span>
-        {!light && <span className="brand-tagline">Islamic Center Template</span>}
+        <span
+          className="brand-tagline"
+          style={{
+            color: light ? '#ccb687' : '#7b0304',
+            fontSize: 10.5,
+            fontWeight: 600,
+            letterSpacing: '0.05em',
+            textTransform: 'uppercase',
+          }}
+        >
+          Quran Academy
+        </span>
       </span>
     </span>
   );
 }
 
 export function TitleDivider({ white = false }) {
-  const stroke = white ? '#ffffff' : '#1D8E5A';
   return (
-    <svg
-      width="126"
-      height="20"
-      viewBox="0 0 126 20"
-      fill="none"
+    <img
+      src={white ? '/assets/img/icons/title-white.svg' : '/assets/img/icons/title.svg'}
+      alt=""
       aria-hidden="true"
-      style={{ display: 'inline-block' }}
-    >
-      <line x1="16" y1="10" x2="110" y2="10" stroke={stroke} strokeWidth="1" strokeOpacity="0.65" />
-      <circle cx="63" cy="10" r="2.5" fill={stroke} />
-      <circle cx="42" cy="10" r="1.5" fill={stroke} />
-      <circle cx="84" cy="10" r="1.5" fill={stroke} />
-      <path
-        d="M16 10C12 10 10 6 12 4C14 2 17 4 16 7C15 10 10 10 6 10C10 10 15 10 16 13C17 16 14 18 12 16C10 14 12 10 16 10Z"
-        stroke={stroke}
-        strokeWidth="1"
-      />
-      <path
-        d="M110 10C114 10 116 6 114 4C112 2 109 4 110 7C111 10 116 10 120 10C116 10 111 10 110 13C109 16 112 18 114 16C116 14 114 10 110 10Z"
-        stroke={stroke}
-        strokeWidth="1"
-      />
-    </svg>
+      style={{
+        display: 'inline-block',
+        height: 22,
+        width: 'auto',
+        filter: white ? 'none' : 'sepia(1) hue-rotate(-45deg) saturate(3) brightness(0.65)',
+      }}
+    />
   );
 }
 
 export function MosqueTinyIcon() {
   return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="#F5C50B" aria-hidden="true">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="#ccb687" aria-hidden="true">
       <path d="M12 2C10.2 4.5 7 6.5 7 11V14H17V11C17 6.5 13.8 4.5 12 2ZM4 15V21H9V17C9 15.9 10.3 15 12 15C13.7 15 15 15.9 15 17V21H20V15H4Z" />
     </svg>
   );

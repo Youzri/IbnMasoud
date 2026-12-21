@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Mail,
   Phone,
@@ -14,9 +14,9 @@ import {
   Facebook,
   Linkedin,
   Youtube,
-} from 'lucide-react';
-import { NAV_ITEMS } from '../data/siteData';
-import { MihrabLogo } from './Ornaments';
+} from "lucide-react";
+import { NAV_ITEMS } from "../data/siteData";
+import { IbnMasudLogo } from "./Ornaments";
 
 function SocialIcons() {
   return (
@@ -40,7 +40,7 @@ function SocialIcons() {
 export default function Header() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState("");
 
   return (
     <>
@@ -59,17 +59,11 @@ export default function Header() {
             </span>
           </div>
 
-          <div
-            style={{
-              fontFamily: "'Amiri', serif",
-              fontSize: 20,
-              color: '#fde047',
-              lineHeight: 1,
-            }}
-            aria-label="Bismillah"
-          >
-            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
-          </div>
+          <img
+            src="/assets/img/icons/bismillah.svg"
+            alt="Bismillah"
+            style={{ height: 28, width: 'auto' }}
+          />
 
           <div className="top-bar-right">
             <span className="top-bar-item">
@@ -88,8 +82,8 @@ export default function Header() {
       {/* Main Navbar */}
       <header className="main-header">
         <div className="container navbar-inner">
-          <Link to="/" aria-label="Mihrab Home">
-            <MihrabLogo />
+          <Link to="/" aria-label="Ibn Masud Quran Academy Home">
+            <IbnMasudLogo />
           </Link>
 
           <nav aria-label="Main navigation">
@@ -124,7 +118,7 @@ export default function Header() {
               <Search size={18} />
             </button>
 
-            <Link to="/register" className="mihrab-btn green_btn">
+            <Link to="/register" className="IbnMasud-btn green_btn">
               JOIN NOW
             </Link>
 
@@ -158,7 +152,7 @@ export default function Header() {
                 onChange={(e) => setQuery(e.target.value)}
                 autoFocus
               />
-              <button type="submit" className="mihrab-btn green_btn">
+              <button type="submit" className="IbnMasud-btn green_btn">
                 Search
               </button>
               <button
@@ -179,7 +173,7 @@ export default function Header() {
         <div className="drawer-backdrop" onClick={() => setDrawerOpen(false)}>
           <div className="drawer-panel" onClick={(e) => e.stopPropagation()}>
             <div className="drawer-header">
-              <MihrabLogo />
+              <IbnMasudLogo />
               <button
                 type="button"
                 className="circle-close-btn"
@@ -190,9 +184,21 @@ export default function Header() {
               </button>
             </div>
 
+            <nav className="drawer-mobile-nav" aria-label="Mobile navigation">
+              {NAV_ITEMS.map((item) => (
+                <Link
+                  key={item.label}
+                  to={item.to}
+                  onClick={() => setDrawerOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+
             <p style={{ fontSize: 14, margin: 0 }}>
-              The Jamia Islamic Center offers structured online Quran, Tajweed, Arabic, and
-              Islamic studies programs for learners worldwide.
+              The Jamia Islamic Center offers structured online Quran, Tajweed,
+              Arabic, and Islamic studies programs for learners worldwide.
             </p>
 
             <div>
@@ -219,7 +225,7 @@ export default function Header() {
 
             <Link
               to="/contact"
-              className="mihrab-btn green_btn"
+              className="IbnMasud-btn green_btn"
               onClick={() => setDrawerOpen(false)}
             >
               CONTACT US
@@ -230,28 +236,28 @@ export default function Header() {
               <div className="top-bar-social">
                 <a
                   href="#facebook"
-                  style={{ borderColor: '#cbd5e1', color: '#222' }}
+                  style={{ borderColor: "#cbd5e1", color: "#222" }}
                   aria-label="Facebook"
                 >
                   <Facebook size={13} />
                 </a>
                 <a
                   href="#x"
-                  style={{ borderColor: '#cbd5e1', color: '#222' }}
+                  style={{ borderColor: "#cbd5e1", color: "#222" }}
                   aria-label="X"
                 >
                   <span style={{ fontWeight: 700, fontSize: 11 }}>X</span>
                 </a>
                 <a
                   href="#linkedin"
-                  style={{ borderColor: '#cbd5e1', color: '#222' }}
+                  style={{ borderColor: "#cbd5e1", color: "#222" }}
                   aria-label="LinkedIn"
                 >
                   <Linkedin size={13} />
                 </a>
                 <a
                   href="#youtube"
-                  style={{ borderColor: '#cbd5e1', color: '#222' }}
+                  style={{ borderColor: "#cbd5e1", color: "#222" }}
                   aria-label="YouTube"
                 >
                   <Youtube size={13} />

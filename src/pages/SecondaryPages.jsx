@@ -43,7 +43,7 @@ export function CoursesPage({ style = 1 }) {
                   <h3 className="course-title">
                     <Link to="/course-details">{course.title}</Link>
                   </h3>
-                  <Link to="/course-details" className="mihrab-btn green_btn">
+                  <Link to="/course-details" className="IbnMasud-btn green_btn">
                     START NOW
                   </Link>
                 </div>
@@ -120,7 +120,7 @@ export function ContactPage() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
-                alert('Thank you for contacting Mihrab Islamic Center!');
+                alert('Thank you for contacting Ibn Masud Quran Academy!');
               }}
               style={{ display: 'flex', flexDirection: 'column', gap: 14 }}
             >
@@ -151,7 +151,7 @@ export function ContactPage() {
                   fontFamily: 'Lexend, sans-serif',
                 }}
               />
-              <button type="submit" className="mihrab-btn green_btn">
+              <button type="submit" className="IbnMasud-btn green_btn">
                 SEND MESSAGE
               </button>
             </form>
@@ -194,7 +194,7 @@ export function GenericPage({ title, description }) {
               </tbody>
             </table>
             <div style={{ marginTop: 28 }}>
-              <Link to="/" className="mihrab-btn green_btn">
+              <Link to="/" className="IbnMasud-btn green_btn">
                 BACK TO HOME
               </Link>
             </div>

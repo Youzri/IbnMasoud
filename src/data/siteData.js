@@ -52,8 +52,9 @@ export const HERO_SLIDES = [
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
     ctaLabel: 'DISCOVER MORE',
     ctaTo: '/about',
-    bgImage: '/assets/img/hero-mosque.jpg',
-    personImage: '/assets/img/hero-dua.jpg',
+    bgImage: '/assets/img/slider/slide1.jpg',
+    personImage: '/assets/img/slider/1.png',
+    shapeImage: '/assets/img/slider/shape.png',
   },
   {
     id: 2,
@@ -63,8 +64,9 @@ export const HERO_SLIDES = [
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
     ctaLabel: 'DISCOVER MORE',
     ctaTo: '/about',
-    bgImage: '/assets/img/hero-mosque.jpg',
-    personImage: '/assets/img/hero-dua.jpg',
+    bgImage: '/assets/img/slider/slide2.jpg',
+    personImage: '/assets/img/slider/1.png',
+    shapeImage: '/assets/img/slider/shape.png',
   },
 ];
 
@@ -90,31 +92,31 @@ export const PILLARS = [
     id: 1,
     name: 'Shahada',
     subtitle: 'is the First Pillar of Islam',
-    image: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/pillars/1.png',
   },
   {
     id: 2,
     name: 'Salah',
     subtitle: 'is the Second Pillar of Islam',
-    image: '/assets/img/testimonial-man.jpg',
+    image: '/assets/img/pillars/2.png',
   },
   {
     id: 3,
     name: 'Zakat',
     subtitle: 'is the Third Pillar of Islam',
-    image: '/assets/img/prayer-learning.jpg',
+    image: '/assets/img/pillars/4.png',
   },
   {
     id: 4,
     name: 'Sawm',
     subtitle: 'is the Fourth Pillar of Islam',
-    image: '/assets/img/course-quran-2.jpg',
+    image: '/assets/img/pillars/3.png',
   },
   {
     id: 5,
     name: 'Hajj',
     subtitle: 'is the Fifth Pillar of Islam',
-    image: '/assets/img/pillar-kaaba.jpg',
+    image: '/assets/img/pillars/5.png',
   },
 ];
 
@@ -124,42 +126,42 @@ export const SERVICES = [
     title: 'Online Courses',
     description:
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
-    icon: 'online-courses',
+    icon: '/assets/img/services/online-learning.svg',
   },
   {
     id: 2,
     title: 'Live Classes',
     description:
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
-    icon: 'live-classes',
+    icon: '/assets/img/services/elearning.svg',
   },
   {
     id: 3,
     title: 'Online Library',
     description:
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
-    icon: 'online-library',
+    icon: '/assets/img/services/book.svg',
   },
   {
     id: 4,
     title: 'Quran Learning',
     description:
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
-    icon: 'quran-learning',
+    icon: '/assets/img/services/quran.svg',
   },
   {
     id: 5,
     title: 'Islamic History',
     description:
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
-    icon: 'islamic-history',
+    icon: '/assets/img/services/islamic.svg',
   },
   {
     id: 6,
     title: 'Islamic Culture',
     description:
       'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur facilisis sed odio at scelerisque.',
-    icon: 'islamic-culture',
+    icon: '/assets/img/services/praying.svg',
   },
 ];
 
@@ -172,8 +174,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/course-quran-1.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/1.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -184,8 +186,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/course-quran-2.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/2.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -196,8 +198,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/prayer-learning.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/3.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -208,8 +210,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/hero-mosque.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/4.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -220,8 +222,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/prayer-learning.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/5.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -232,8 +234,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/course-quran-1.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/6.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -244,8 +246,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/course-quran-2.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/7.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
   {
@@ -256,8 +258,8 @@ export const COURSES = [
     students: '1.2k Students',
     duration: '8 Hours',
     author: 'Kari. Abdul Hakim',
-    image: '/assets/img/blog-mosque.jpg',
-    avatar: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/courses/8.jpg',
+    avatar: '/assets/img/author/1.png',
     rating: 5,
   },
 ];
@@ -275,32 +277,32 @@ export const SCHOLARS = [
     id: 1,
     name: 'Tariq Ismail',
     role: 'QURAN TEACHER',
-    image: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/scholars/1.png',
   },
   {
     id: 2,
     name: 'Abdullah Al-Masud',
     role: 'QURAN TEACHER',
-    image: '/assets/img/testimonial-man.jpg',
+    image: '/assets/img/scholars/2.png',
   },
   {
     id: 3,
     name: 'Faruq Hasan',
     role: 'QURAN TEACHER',
-    image: '/assets/img/hero-dua.jpg',
+    image: '/assets/img/scholars/3.png',
   },
   {
     id: 4,
     name: 'Yahya Rahman',
     role: 'QURAN TEACHER',
-    image: '/assets/img/testimonial-man.jpg',
+    image: '/assets/img/scholars/4.png',
   },
 ];
 
 export const STATS = [
-  { id: 1, value: '120+', label: 'Online Courses', icon: 'courses' },
-  { id: 2, value: '50+', label: 'Expert Tutors', icon: 'tutors' },
-  { id: 3, value: '10k+', label: 'Happy Students', icon: 'students' },
+  { id: 1, value: '120+', label: 'Online Courses', icon: '/assets/img/counter/online-learning.svg' },
+  { id: 2, value: '50+', label: 'Expert Tutors', icon: '/assets/img/counter/trainers.svg' },
+  { id: 3, value: '10k+', label: 'Happy Students', icon: '/assets/img/counter/graduated.svg' },
 ];
 
 export const TESTIMONIALS = [
@@ -311,8 +313,8 @@ export const TESTIMONIALS = [
     name: 'Ali Hammam',
     role: 'CEO of ABC Ltd',
     rating: 4,
-    avatar: '/assets/img/hero-dua.jpg',
-    photo: '/assets/img/testimonial-man.jpg',
+    avatar: '/assets/img/review/1.png',
+    photo: '/assets/img/review/review.png',
   },
   {
     id: 2,
@@ -321,8 +323,8 @@ export const TESTIMONIALS = [
     name: 'Fatima Zahra',
     role: 'Parent & Student',
     rating: 5,
-    avatar: '/assets/img/testimonial-man.jpg',
-    photo: '/assets/img/prayer-learning.jpg',
+    avatar: '/assets/img/review/1.png',
+    photo: '/assets/img/review/review.png',
   },
 ];
 
@@ -333,7 +335,7 @@ export const BLOG_POSTS = [
     date: '18 August, 2026',
     comments: '25 Comments',
     title: 'What Are The Conditions Of The Shahadah In Islam',
-    image: '/assets/img/blog-mosque.jpg',
+    image: '/assets/img/blog/1.jpg',
   },
   {
     id: 2,
@@ -341,7 +343,7 @@ export const BLOG_POSTS = [
     date: '18 August, 2026',
     comments: '25 Comments',
     title: 'Abandoning Prayer – Why To Avoid At All Costs?',
-    image: '/assets/img/course-quran-1.jpg',
+    image: '/assets/img/blog/2.jpg',
   },
   {
     id: 3,
@@ -349,6 +351,6 @@ export const BLOG_POSTS = [
     date: '18 August, 2026',
     comments: '25 Comments',
     title: 'The Purpose Of Revelation Of The Holy Quran',
-    image: '/assets/img/course-quran-2.jpg',
+    image: '/assets/img/blog/3.jpg',
   },
 ];

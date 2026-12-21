@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, ArrowUp, Facebook, Linkedin, Youtube } from 'lucide-react';
-import { MihrabLogo, MosqueTinyIcon } from './Ornaments';
+import { IbnMasudLogo, MosqueTinyIcon } from './Ornaments';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
@@ -28,12 +28,16 @@ export default function Footer() {
   return (
     <>
       <footer className="site-footer">
-        <div className="container">
+        <img src="/assets/img/shapes/fstars.svg" alt="" aria-hidden="true" className="footer-shape footer-shape-stars" />
+        <img src="/assets/img/shapes/fcircle.svg" alt="" aria-hidden="true" className="footer-shape footer-shape-circle" />
+        <img src="/assets/img/shapes/fdots.svg" alt="" aria-hidden="true" className="footer-shape footer-shape-dots" />
+        <img src="/assets/img/shapes/vline.svg" alt="" aria-hidden="true" className="footer-shape footer-shape-vline" />
+        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="footer-grid">
             {/* Col 1: Brand & Contact */}
             <div>
-              <Link to="/" aria-label="Mihrab Home">
-                <MihrabLogo light />
+              <Link to="/" aria-label="Ibn Masud Quran Academy Home">
+                <IbnMasudLogo light />
               </Link>
               <div className="footer-contact-list">
                 <div className="footer-contact-item">
@@ -141,7 +145,7 @@ export default function Footer() {
             </a>
           </div>
 
-          <div className="footer-copyright">Copyright 2026 All Rights Reserved Mihrab</div>
+          <div className="footer-copyright">Copyright 2026 All Rights Reserved Ibn Masud Quran Academy</div>
         </div>
       </footer>
 
@@ -152,7 +156,7 @@ export default function Footer() {
         aria-label="Scroll to top"
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         style={{
-          background: `conic-gradient(#1D8E5A ${scrollPct}%, #e2e8f0 ${scrollPct}% 100%)`,
+          background: `conic-gradient(#820004 ${scrollPct}%, #e2e8f0 ${scrollPct}% 100%)`,
           padding: 3,
         }}
       >
